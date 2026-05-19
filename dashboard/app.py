@@ -96,7 +96,7 @@ This project predicts Netflix content ratings using:
 # LOAD DATASET
 # =========================================
 
-df = pd.read_csv("../dataset/netflix.csv")
+df = pd.read_csv("dataset/netflix.csv")
 
 # =========================================
 # SELECT IMPORTANT COLUMNS
